@@ -46,7 +46,7 @@
                 "open_issues": 7,
                 "owner": "tinygo-org",
                 "repo": "vscode-tinygo",
-                "stars": 29,
+                "stars": 30,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:34:04.133Z"
@@ -355,7 +355,7 @@
                     "language": "Go",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-18T22:28:04Z",
-                    "open_issues": 154,
+                    "open_issues": 155,
                     "owner": "tinygo-org",
                     "repo": "drivers",
                     "stars": 757,
@@ -688,11 +688,11 @@
                     "id": 175249826,
                     "language": "Go",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T05:05:34Z",
-                    "open_issues": 0,
+                    "last_commit": "2026-11-29T05:05:24Z",
+                    "open_issues": 1,
                     "owner": "bluenviron",
                     "repo": "gomavlib",
-                    "stars": 202,
+                    "stars": 203,
                     "topics": [
                       "go",
                       "golang",
@@ -1179,7 +1179,7 @@
                 "open_issues": 1,
                 "owner": "aperturerobotics",
                 "repo": "protobuf-go-lite",
-                "stars": 65,
+                "stars": 66,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:34:04.133Z"
@@ -1228,7 +1228,7 @@
                 "open_issues": 3,
                 "owner": "tinygo-org",
                 "repo": "tinygba",
-                "stars": 38,
+                "stars": 39,
                 "topics": [
                   "gameboy-advance",
                   "golang",
@@ -1622,11 +1622,11 @@
                 "id": 189875241,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T20:22:48Z",
-                "open_issues": 116,
+                "last_commit": "2026-11-29T10:34:39Z",
+                "open_issues": 115,
                 "owner": "tinygo-org",
                 "repo": "bluetooth",
-                "stars": 1026,
+                "stars": 1027,
                 "topics": [
                   "ble",
                   "bluetooth",
@@ -1662,7 +1662,7 @@
                 "language": "Go",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-18T22:28:04Z",
-                "open_issues": 154,
+                "open_issues": 155,
                 "owner": "tinygo-org",
                 "repo": "drivers",
                 "stars": 757,
@@ -2094,10 +2094,10 @@
             "language": "Go",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-24T18:04:27Z",
-            "open_issues": 171,
+            "open_issues": 172,
             "owner": "u-root",
             "repo": "u-root",
-            "stars": 3093,
+            "stars": 3094,
             "topics": [
               "busybox",
               "coreboot",
@@ -2182,8 +2182,8 @@
             "id": 230667560,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-22T03:12:33Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-29T03:12:19Z",
+            "open_issues": 6,
             "owner": "x448",
             "repo": "float16",
             "stars": 100,
@@ -2430,7 +2430,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:48:54.719Z",
+    "last_updated": "2026-11-29T10:55:48.169Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome TinyGo projects and libraries. Inspired by awesome-go.",

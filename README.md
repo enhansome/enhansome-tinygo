@@ -1,6 +1,6 @@
 # awesome-tinygo with stars
 
-A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,441 | 🐛 101 | 🌐 Go | 📅 2026-11-27.
+A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 196,623 | 🐛 97 | 🌐 Go | 📅 2026-11-28.
 
 **Contributing**:
 
@@ -41,7 +41,7 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 ## Code Editing
 
 * [Display Simulator](https://github.com/sago35/tinydisplay) ⭐ 40 | 🐛 0 | 🌐 Go | 📅 2025-11-13 - `tinydisplay` is a tiny display for TinyGo development.
-* [VSCode](https://github.com/tinygo-org/vscode-tinygo) ⭐ 29 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-23 - TinyGo support for Visual Studio Code.
+* [VSCode](https://github.com/tinygo-org/vscode-tinygo) ⭐ 30 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-23 - TinyGo support for Visual Studio Code.
 * [Vim](https://github.com/sago35/tinygo.vim) ⭐ 23 | 🐛 0 | 🌐 Vim Script | 📅 2025-12-17 - TinyGo support for Vim/NeoVim.
 * [bash/zsh/clink](https://github.com/sago35/tinygo-autocmpl) ⭐ 17 | 🐛 0 | 🌐 Go | 📅 2026-07-06 - Adds bash/zsh/clink auto-completion to TinyGo.
 * [VSCode Plugin](https://github.com/amken3d/tinygo-toolkit) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-01-09 - A comprehensive TinyGo development environment for VS Code with SDK management, target selection, board browser, driver explorer, build tools, and serial monitor
@@ -64,7 +64,7 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ### General use
 
-* [TinyGo Drivers](https://github.com/tinygo-org/drivers) ⭐ 757 | 🐛 154 | 🌐 Go | 📅 2026-11-18 - Provides a collection of hardware drivers for devices such as sensors and displays that can be used together with TinyGo.
+* [TinyGo Drivers](https://github.com/tinygo-org/drivers) ⭐ 757 | 🐛 155 | 🌐 Go | 📅 2026-11-18 - Provides a collection of hardware drivers for devices such as sensors and displays that can be used together with TinyGo.
 * [mm-go](https://github.com/joetifa2003/mm-go) ⭐ 196 | 🐛 1 | 🌐 Go | 📅 2025-01-05 - Generic manual memory management for golang.
 * [periph/devices](https://github.com/periph/devices) ⭐ 114 | 🐛 11 | 🌐 Go | 📅 2026-11-09 - Device drivers.
 * [tinymath](https://github.com/orsinium-labs/tinymath) ⭐ 102 | 🐛 0 | 🌐 Go | 📅 2026-10-19 - The fastest and smallest Go math library for constrained environments, like microcontrollers or WebAssembly.
@@ -79,7 +79,7 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ### Protocol implementations
 
-* [gomavlib](https://github.com/bluenviron/gomavlib) ⭐ 202 | 🐛 0 | 🌐 Go | 📅 2026-11-27 - Mavlink protocol (2.0 and 1.0) implementation in Go for control and instrumentation of autonomous vehicles.
+* [gomavlib](https://github.com/bluenviron/gomavlib) ⭐ 203 | 🐛 1 | 🌐 Go | 📅 2026-11-29 - Mavlink protocol (2.0 and 1.0) implementation in Go for control and instrumentation of autonomous vehicles.
 * [mlkem768](https://github.com/FiloSottile/mlkem768) ⭐ 195 | 🐛 0 | 🌐 Go | 📅 2026-02-14 - Quantum-resistant key encapsulation method ML-KEM (formerly known as Kyber) implementation in Go.
 * [natiu-mqtt](https://github.com/soypat/natiu-mqtt) ⭐ 106 | 🐛 2 | 🌐 Go | 📅 2026-07-06 - A dead-simple, extensible MQTT implementation well suited for embedded systems.
 * [seqs](https://github.com/soypat/seqs) ⚠️ Archived - Networking library for use on microcontrollers. Basically a more featureful LWIP.
@@ -103,12 +103,12 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 * [gjson](https://github.com/tidwall/gjson) ⭐ 15,582 | 🐛 13 | 🌐 Go | 📅 2026-11-25 - Get JSON values quickly - JSON parser for Go
 * [easyjson](https://github.com/mailru/easyjson) ⭐ 4,917 | 🐛 104 | 🌐 Go | 📅 2026-03-14 - Fast JSON serializer for golang.
 * [jsony](https://github.com/orsinium-labs/jsony) ⭐ 174 | 🐛 0 | 🌐 Go | 📅 2025-11-20 - A blazing fast and safe Go package for serializing JSON
-* [protobuf-go-lite](https://github.com/aperturerobotics/protobuf-go-lite) ⭐ 65 | 🐛 1 | 🌐 Go | 📅 2026-11-27 - Reflection-free Protobuf for Go.
+* [protobuf-go-lite](https://github.com/aperturerobotics/protobuf-go-lite) ⭐ 66 | 🐛 1 | 🌐 Go | 📅 2026-11-27 - Reflection-free Protobuf for Go.
 
 ## Gaming
 
 * [koebiten](https://github.com/sago35/koebiten) ⭐ 59 | 🐛 0 | 🌐 Go | 📅 2026-08-29 - Koebiten is a 2D game engine that runs on TinyGo. Inspired by Ebitengine and is characterized by its simple API.
-* [tinygba](https://github.com/tinygo-org/tinygba) ⭐ 38 | 🐛 3 | 🌐 Go | 📅 2026-02-22 - Tools and helpers for developing GBA programs using TinyGo.
+* [tinygba](https://github.com/tinygo-org/tinygba) ⭐ 39 | 🐛 3 | 🌐 Go | 📅 2026-02-22 - Tools and helpers for developing GBA programs using TinyGo.
 * [wasm4go](https://github.com/orsinium-labs/wasm4go) ⭐ 29 | 🐛 0 | 🌐 Go | 📅 2024-03-29 - Framework for making WASM-4 games with Go (and TinyGo).
 * [Flappy Boot](https://github.com/bjatkin/flappy-boot) ⭐ 26 | 🐛 3 | 🌐 Go | 📅 2024-09-02 - clone of flappy bird for the GBA written using TinyGo.
 * [gonx](https://github.com/racerxdl/gonx) ⭐ 19 | 🐛 0 | 🌐 Go | 📅 2021-01-03 - Wrapper around libnx for developing Nintendo Switch programs using TinyGo.
@@ -136,8 +136,8 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ## Wireless Communication
 
-* [Go Bluetooth](https://github.com/tinygo-org/bluetooth) ⭐ 1,026 | 🐛 116 | 🌐 C | 📅 2026-11-25 - Go Bluetooth is a cross-platform package for using Bluetooth Low Energy hardware from the Go programming language.
-* [lorawan](https://github.com/tinygo-org/drivers/tree/release/lora/lorawan) ⭐ 757 | 🐛 154 | 🌐 Go | 📅 2026-11-18 - LoRaWAN implementation for embedded devices using TinyGo.
+* [Go Bluetooth](https://github.com/tinygo-org/bluetooth) ⭐ 1,027 | 🐛 115 | 🌐 C | 📅 2026-11-29 - Go Bluetooth is a cross-platform package for using Bluetooth Low Energy hardware from the Go programming language.
+* [lorawan](https://github.com/tinygo-org/drivers/tree/release/lora/lorawan) ⭐ 757 | 🐛 155 | 🌐 Go | 📅 2026-11-18 - LoRaWAN implementation for embedded devices using TinyGo.
 * [WSPR in TinyGo](https://github.com/tdunning/go-wspr) ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2025-06-04 - A WSPR implementation that uses RP2040 capabilities like DMA and the PIO to measure and control frequencies to high precision to encode and drive WSPR signals.
 
 # Awesome TinyGo Creations
@@ -163,10 +163,10 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 **Packages that make life easier or more awesome in TinyGo**
 
-* [`u-root`](https://github.com/u-root/u-root) ⭐ 3,093 | 🐛 171 | 🌐 Go | 📅 2026-11-24 - Go versions of many standard Linux tools, such as ls, cp, or shutdown among other awesome OS stuff.
+* [`u-root`](https://github.com/u-root/u-root) ⭐ 3,094 | 🐛 172 | 🌐 Go | 📅 2026-11-24 - Go versions of many standard Linux tools, such as ls, cp, or shutdown among other awesome OS stuff.
 * [`cbor`](https://github.com/fxamacker/cbor) ⭐ 1,111 | 🐛 29 | 🌐 Go | 📅 2026-11-27 - Library for encoding and decoding Concise Binary Object Representation data and Sequences (RFC8949).
 * [`mathgl`](https://github.com/go-gl/mathgl) ⭐ 611 | 🐛 9 | 🌐 Go | 📅 2024-11-03 - A pure Go 3D math library.
-* [`float16`](https://github.com/x448/float16) ⭐ 100 | 🐛 5 | 🌐 Go | 📅 2026-11-22 - IEEE 754 half-precision floating-point format (binary16) library.
+* [`float16`](https://github.com/x448/float16) ⭐ 100 | 🐛 6 | 🌐 Go | 📅 2026-11-29 - IEEE 754 half-precision floating-point format (binary16) library.
 * [`math32`](https://github.com/chewxy/math32) ⭐ 86 | 🐛 1 | 🌐 Go | 📅 2026-11-24 - 32bit math functions in pure Go.
 * [`godsp`](https://github.com/goccmack/godsp) ⭐ 39 | 🐛 1 | 🌐 Go | 📅 2020-03-14 - Basic digital signal processing functions using the discrete wavelet transform (DWT).
 * [`tinystring`](https://github.com/cdvelop/tinystring) ⭐ 21 | 🐛 0 | 🌐 Go | 📅 2026-11-27 - Lightweight text manipulation library with a fluid API and no external dependencies.
@@ -190,4 +190,4 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
