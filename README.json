@@ -1622,8 +1622,8 @@
                 "id": 189875241,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T10:34:39Z",
-                "open_issues": 115,
+                "last_commit": "2026-11-30T10:32:23Z",
+                "open_issues": 113,
                 "owner": "tinygo-org",
                 "repo": "bluetooth",
                 "stars": 1027,
@@ -2093,11 +2093,11 @@
             "id": 46462030,
             "language": "Go",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-24T18:04:27Z",
+            "last_commit": "2026-11-30T07:05:25Z",
             "open_issues": 172,
             "owner": "u-root",
             "repo": "u-root",
-            "stars": 3094,
+            "stars": 3096,
             "topics": [
               "busybox",
               "coreboot",
@@ -2430,7 +2430,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:55:48.169Z",
+    "last_updated": "2026-11-30T12:13:46.514Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome TinyGo projects and libraries. Inspired by awesome-go.",
@@ -2442,7 +2442,7 @@
       "open_issues": 0,
       "owner": "tinygo-org",
       "repo": "awesome-tinygo",
-      "stars": 167,
+      "stars": 168,
       "topics": [
         "awesome",
         "awesome-list",
