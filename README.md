@@ -1,6 +1,6 @@
 # awesome-tinygo with stars
 
-A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 197,054 | 🐛 96 | 🌐 Go | 📅 2026-12-01.
+A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://github.com/avelino/awesome-go) ⭐ 197,268 | 🐛 98 | 🌐 Go | 📅 2026-12-02.
 
 **Contributing**:
 
@@ -64,14 +64,14 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ### General use
 
-* [TinyGo Drivers](https://github.com/tinygo-org/drivers) ⭐ 758 | 🐛 154 | 🌐 Go | 📅 2026-12-01 - Provides a collection of hardware drivers for devices such as sensors and displays that can be used together with TinyGo.
+* [TinyGo Drivers](https://github.com/tinygo-org/drivers) ⭐ 760 | 🐛 157 | 🌐 Go | 📅 2026-12-02 - Provides a collection of hardware drivers for devices such as sensors and displays that can be used together with TinyGo.
 * [mm-go](https://github.com/joetifa2003/mm-go) ⭐ 196 | 🐛 1 | 🌐 Go | 📅 2025-01-05 - Generic manual memory management for golang.
 * [periph/devices](https://github.com/periph/devices) ⭐ 114 | 🐛 11 | 🌐 Go | 📅 2026-11-09 - Device drivers.
 * [tinymath](https://github.com/orsinium-labs/tinymath) ⭐ 102 | 🐛 0 | 🌐 Go | 📅 2026-10-19 - The fastest and smallest Go math library for constrained environments, like microcontrollers or WebAssembly.
 * [go-pico](https://github.com/djthorpe/go-pico) ⭐ 70 | 🐛 7 | 🌐 Go | 📅 2022-11-20 - Raspberry Pi RP2040 Pico SDK for golang.
 * [go-maquina](https://github.com/soypat/go-maquina) ⭐ 58 | 🐛 0 | 🌐 Go | 📅 2023-08-25 - Finite State Machine (FSM) implementation with simplicity and maintainability in mind using Go generics.
 * [pio](https://github.com/tinygo-org/pio) ⭐ 51 | 🐛 8 | 🌐 Go | 📅 2026-10-26 - Programmable I/O API for RP2040/RP2350 using TinyGo
-* [tinyfs](https://github.com/tinygo-org/tinyfs) ⭐ 46 | 🐛 7 | 🌐 C | 📅 2026-10-13 - Embedded filesystems for TinyGo like FATfs and LittleFS on microcontrollers.
+* [tinyfs](https://github.com/tinygo-org/tinyfs) ⭐ 46 | 🐛 8 | 🌐 C | 📅 2026-10-13 - Embedded filesystems for TinyGo like FATfs and LittleFS on microcontrollers.
 * [tinytest](https://github.com/orsinium-labs/tinytest) ⭐ 35 | 🐛 0 | 🌐 Go | 📅 2024-03-02 - The only assertion library that works with TinyGo
 * [fat](https://github.com/soypat/fat) ⭐ 19 | 🐛 0 | 🌐 Go | 📅 2026-10-01 - Filesystem implementation using the File Allocation Table in pure Go.
 * [bouncer](https://github.com/eyelight/bouncer) ⭐ 8 | 🐛 1 | 🌐 Go | 📅 2023-06-21 - bouncer is a button input handler library supporting press-lengths of different durations, and debouncing.
@@ -100,14 +100,14 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ## Encoders
 
-* [gjson](https://github.com/tidwall/gjson) ⭐ 15,582 | 🐛 13 | 🌐 Go | 📅 2026-11-25 - Get JSON values quickly - JSON parser for Go
-* [easyjson](https://github.com/mailru/easyjson) ⭐ 4,917 | 🐛 104 | 🌐 Go | 📅 2026-03-14 - Fast JSON serializer for golang.
+* [gjson](https://github.com/tidwall/gjson) ⭐ 15,583 | 🐛 13 | 🌐 Go | 📅 2026-11-25 - Get JSON values quickly - JSON parser for Go
+* [easyjson](https://github.com/mailru/easyjson) ⭐ 4,918 | 🐛 104 | 🌐 Go | 📅 2026-03-14 - Fast JSON serializer for golang.
 * [jsony](https://github.com/orsinium-labs/jsony) ⭐ 174 | 🐛 0 | 🌐 Go | 📅 2025-11-20 - A blazing fast and safe Go package for serializing JSON
 * [protobuf-go-lite](https://github.com/aperturerobotics/protobuf-go-lite) ⭐ 66 | 🐛 1 | 🌐 Go | 📅 2026-11-27 - Reflection-free Protobuf for Go.
 
 ## Gaming
 
-* [koebiten](https://github.com/sago35/koebiten) ⭐ 59 | 🐛 0 | 🌐 Go | 📅 2026-08-29 - Koebiten is a 2D game engine that runs on TinyGo. Inspired by Ebitengine and is characterized by its simple API.
+* [koebiten](https://github.com/sago35/koebiten) ⭐ 60 | 🐛 0 | 🌐 Go | 📅 2026-08-29 - Koebiten is a 2D game engine that runs on TinyGo. Inspired by Ebitengine and is characterized by its simple API.
 * [tinygba](https://github.com/tinygo-org/tinygba) ⭐ 39 | 🐛 3 | 🌐 Go | 📅 2026-02-22 - Tools and helpers for developing GBA programs using TinyGo.
 * [wasm4go](https://github.com/orsinium-labs/wasm4go) ⭐ 29 | 🐛 0 | 🌐 Go | 📅 2024-03-29 - Framework for making WASM-4 games with Go (and TinyGo).
 * [Flappy Boot](https://github.com/bjatkin/flappy-boot) ⭐ 26 | 🐛 3 | 🌐 Go | 📅 2024-09-02 - clone of flappy bird for the GBA written using TinyGo.
@@ -136,15 +136,15 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ## Wireless Communication
 
-* [Go Bluetooth](https://github.com/tinygo-org/bluetooth) ⭐ 1,027 | 🐛 110 | 🌐 C | 📅 2026-12-01 - Go Bluetooth is a cross-platform package for using Bluetooth Low Energy hardware from the Go programming language.
-* [lorawan](https://github.com/tinygo-org/drivers/tree/release/lora/lorawan) ⭐ 758 | 🐛 154 | 🌐 Go | 📅 2026-12-01 - LoRaWAN implementation for embedded devices using TinyGo.
+* [Go Bluetooth](https://github.com/tinygo-org/bluetooth) ⭐ 1,030 | 🐛 110 | 🌐 C | 📅 2026-12-01 - Go Bluetooth is a cross-platform package for using Bluetooth Low Energy hardware from the Go programming language.
+* [lorawan](https://github.com/tinygo-org/drivers/tree/release/lora/lorawan) ⭐ 760 | 🐛 157 | 🌐 Go | 📅 2026-12-02 - LoRaWAN implementation for embedded devices using TinyGo.
 * [WSPR in TinyGo](https://github.com/tdunning/go-wspr) ⭐ 5 | 🐛 0 | 🌐 Go | 📅 2025-06-04 - A WSPR implementation that uses RP2040 capabilities like DMA and the PIO to measure and control frequencies to high precision to encode and drive WSPR signals.
 
 # Awesome TinyGo Creations
 
 **Hardware and software implementations**
 
-* [go-haystack](https://github.com/hybridgroup/go-haystack) ⭐ 1,549 | 🐛 4 | 🌐 Go | 📅 2026-10-13 - Track personal Bluetooth devices via Apple's "Find My" network using OpenHaystack and Macless-Haystack with tools written in Go/TinyGo. No Apple hardware required!
+* [go-haystack](https://github.com/hybridgroup/go-haystack) ⭐ 1,550 | 🐛 4 | 🌐 Go | 📅 2026-10-13 - Track personal Bluetooth devices via Apple's "Find My" network using OpenHaystack and Macless-Haystack with tools written in Go/TinyGo. No Apple hardware required!
 * [wasmVision](https://github.com/wasmvision/wasmvision) ⭐ 247 | 🐛 2 | 🌐 Go | 📅 2026-02-16 - wasmVision gets you going with computer vision using WebAssembly with processors written using TinyGo/Rust/C.
 * [HeadTracker](https://github.com/ysoldak/HeadTracker) ⭐ 118 | 🐛 6 | 🌐 Go | 📅 2026-06-26 - Bluetooth DIY Head Tracker, for Nano 33 BLE and XIAO BLE Sense boards.
 * [USB HID Keyboard firmware for TinyGo](https://github.com/sago35/tinygo-keyboard) ⭐ 118 | 🐛 12 | 🌐 Go | 📅 2026-11-16 - keyboard firmware for tinygo
@@ -163,9 +163,9 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 **Packages that make life easier or more awesome in TinyGo**
 
-* [`u-root`](https://github.com/u-root/u-root) ⭐ 3,097 | 🐛 171 | 🌐 Go | 📅 2026-12-01 - Go versions of many standard Linux tools, such as ls, cp, or shutdown among other awesome OS stuff.
-* [`cbor`](https://github.com/fxamacker/cbor) ⭐ 1,112 | 🐛 28 | 🌐 Go | 📅 2026-11-30 - Library for encoding and decoding Concise Binary Object Representation data and Sequences (RFC8949).
-* [`mathgl`](https://github.com/go-gl/mathgl) ⭐ 611 | 🐛 9 | 🌐 Go | 📅 2024-11-03 - A pure Go 3D math library.
+* [`u-root`](https://github.com/u-root/u-root) ⭐ 3,096 | 🐛 169 | 🌐 Go | 📅 2026-12-02 - Go versions of many standard Linux tools, such as ls, cp, or shutdown among other awesome OS stuff.
+* [`cbor`](https://github.com/fxamacker/cbor) ⭐ 1,112 | 🐛 29 | 🌐 Go | 📅 2026-12-03 - Library for encoding and decoding Concise Binary Object Representation data and Sequences (RFC8949).
+* [`mathgl`](https://github.com/go-gl/mathgl) ⭐ 611 | 🐛 10 | 🌐 Go | 📅 2024-11-03 - A pure Go 3D math library.
 * [`float16`](https://github.com/x448/float16) ⭐ 100 | 🐛 6 | 🌐 Go | 📅 2026-11-29 - IEEE 754 half-precision floating-point format (binary16) library.
 * [`math32`](https://github.com/chewxy/math32) ⭐ 86 | 🐛 1 | 🌐 Go | 📅 2026-11-24 - 32bit math functions in pure Go.
 * [`godsp`](https://github.com/goccmack/godsp) ⭐ 39 | 🐛 1 | 🌐 Go | 📅 2020-03-14 - Basic digital signal processing functions using the discrete wavelet transform (DWT).
@@ -184,10 +184,10 @@ A curated list of awesome TinyGo projects. Inspired by [awesome-go](https://gith
 
 ### Tutorials
 
-* [Blinky tutorial](https://github.com/tinygo-org/tinygo-site/blob/379c887947063e08bc9547a034b7ced68ab30628/content/getting-started/blinky.md) ⭐ 71 | 🐛 56 | 🌐 HTML | 📅 2026-11-13 - A tutorial to get familiar with TinyGo basics.
+* [Blinky tutorial](https://github.com/tinygo-org/tinygo-site/blob/379c887947063e08bc9547a034b7ced68ab30628/content/getting-started/blinky.md) ⭐ 71 | 🐛 56 | 🌐 HTML | 📅 2026-12-02 - A tutorial to get familiar with TinyGo basics.
 * [TinyGo Seeed Grove](https://github.com/soypat/tinygo-seeed-grove) ⭐ 19 | 🐛 3 | 🌐 Go | 📅 2026-08-04 - Step by step guide, drivers and examples for the Seeed Studio Grove modules and the TinyGo XIAO Starter Kit.
 * [Espressif TinyGo Embedded Workshop](https://developer.espressif.com/workshops/tinygo/) - Hands-on workshop for TinyGo on ESP32 microcontrollers covering GPIO, displays, sensors, Wi-Fi and edge AI.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
